@@ -1,0 +1,7 @@
+﻿Name,Quantity,Component
+U1,1,Arduino Uno R3
+R1,1,Photoresistor
+"D1, D2, D3, D9, D10, D11",6,White LED
+"D4, D5, D6, D7, D8",5,Yellow LED
+"R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14",11,220 Ω Resistor
+R15,1,10 kΩ Resistor
