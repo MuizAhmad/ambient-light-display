@@ -54,8 +54,8 @@ w = white, y = yellow, y* = PWM center LED
 | Component | Quantity | Notes |
 |-----------|----------|-------|
 | Elegoo Uno R3 | 1 | Arduino clone |
-| White LED | 5 | Visualization array |
-| Yellow LED | 6 | Visualization array + PWM Center LED |
+| White LED | 6 | Visualization array |
+| Yellow LED | 5 | Visualization array + PWM Center LED |
 | 220Ω resistor | 11 | One per LED |
 | LDR photoresistor | 1 | Connected to A0 |
 | 10kΩ resistor | 1 | Voltage divider pull-down |
